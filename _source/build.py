@@ -70,6 +70,14 @@ PUB_FILTER_JS = """<script>
 </script>"""
 
 
+SEASON_JS = """<script>
+(function(){var d=new Date(Date.now()+9*3600*1000),m=d.getUTCMonth(),day=d.getUTCDate(),y=d.getUTCFullYear(),s='';
+if(m===11)s='xmas';else if(m===0&&day<=10)s='ny';
+if(s)document.body.setAttribute('data-season',s);
+var e=document.querySelectorAll('.ny-year');for(var i=0;i<e.length;i++)e[i].textContent=y;})();
+</script>"""
+
+
 def render_vals(script):
     js = ('class DCLogic{constructor(){this.props={};this.state={}}setState(){}}\n' + script +
           '\nprocess.stdout.write(JSON.stringify(new Component().renderVals(),(k,v)=>typeof v==="function"?undefined:v));')
@@ -142,6 +150,7 @@ def build_page(src_name, out_name, title):
         body = body.replace(f'href="{src}', f'href="{dst}')
     body = body.replace('href="#" style="color: #862633; border-bottom', f'href="{out_name}" style="color: #862633; border-bottom')
     body = body.replace('<a href="#" style="display: flex; align-items: center; gap: 12px">', '<a href="index.html" style="display: flex; align-items: center; gap: 12px">')
+    body += SEASON_JS
     if src_name == 'Publications.dc.html' and 'data-filter' in body:
         body += PUB_FILTER_JS
     page = f'''<!doctype html>
