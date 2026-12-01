@@ -71,10 +71,18 @@ PUB_FILTER_JS = """<script>
 
 
 SEASON_JS = """<script>
-(function(){var d=new Date(Date.now()+9*3600*1000),m=d.getUTCMonth(),day=d.getUTCDate(),y=d.getUTCFullYear(),s='';
-if(m===11)s='xmas';else if(m===0&&day<=10)s='ny';
+(function(){
+// Korean holidays (KASI): [Seollal day, Chuseok day], 2026-2031. Extend this table for later years.
+var L={2026:['02-17','09-25'],2027:['02-07','09-15'],2028:['01-27','10-03'],2029:['02-13','09-22'],2030:['02-03','09-12'],2031:['01-23','10-01']};
+var now=new Date(Date.now()+9*3600*1000),y=now.getUTCFullYear(),m=now.getUTCMonth(),d=now.getUTCDate(),t=Date.UTC(y,m,d),s='';
+function near(md){if(!md)return false;var c=Date.UTC(y,+md.slice(0,2)-1,+md.slice(3));return Math.abs(t-c)<=3*86400000;}
+var h=L[y]||[];
+if(near(h[0]))s='seollal';else if(near(h[1]))s='chuseok';
+else if(m===11)s='xmas';else if(m===0&&d<=10)s='ny';
+else if(m===2&&d<=7)s='spring';else if(m===8&&d<=7)s='fall';
 if(s)document.body.setAttribute('data-season',s);
-var e=document.querySelectorAll('.ny-year');for(var i=0;i<e.length;i++)e[i].textContent=y;})();
+var e=document.querySelectorAll('.ny-year,.cur-year');for(var i=0;i<e.length;i++)e[i].textContent=y;
+})();
 </script>"""
 
 
