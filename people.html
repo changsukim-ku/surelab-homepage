@@ -566,7 +566,7 @@ a{color:#17171B;text-decoration:none}a:hover{color:#862633}.pcard{transition:bor
 
 <div style="display: flex; gap: 16px; padding: 12px 0; border-bottom: 1px solid #EEECE8; font-size: 14px">
 <span style="flex: 0 0 44px; color: #55555E">2022</span>
-<span style="flex: 0 0 150px; font-weight: 600">Won-Hee Park</span>
+<span style="flex: 0 0 150px; font-weight: 600">Wonhui Park</span>
 <span style="flex: 1 1 auto; min-width: 0; color: #44444C">Gauss Labs</span>
 </div>
 
@@ -621,6 +621,7 @@ if(near(h[0]))s='seollal';else if(near(h[1]))s='chuseok';
 else if(m===11)s='xmas';else if(m===0&&d<=10)s='ny';
 else if(m===2&&d<=7)s='spring';else if(m===8&&d<=7)s='fall';
 if(s)document.body.setAttribute('data-season',s);
+var today=now.toISOString().slice(0,10),n=document.querySelectorAll('.news');for(var k=0;k<n.length;k++){var a=n[k].getAttribute('data-from')||'0000',z=n[k].getAttribute('data-until')||'9999';if(today>=a&&today<=z)n[k].classList.add('on');}
 var e=document.querySelectorAll('.ny-year,.cur-year');for(var i=0;i<e.length;i++)e[i].textContent=y;
 })();
 </script>

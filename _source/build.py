@@ -81,6 +81,7 @@ if(near(h[0]))s='seollal';else if(near(h[1]))s='chuseok';
 else if(m===11)s='xmas';else if(m===0&&d<=10)s='ny';
 else if(m===2&&d<=7)s='spring';else if(m===8&&d<=7)s='fall';
 if(s)document.body.setAttribute('data-season',s);
+var today=now.toISOString().slice(0,10),n=document.querySelectorAll('.news');for(var k=0;k<n.length;k++){var a=n[k].getAttribute('data-from')||'0000',z=n[k].getAttribute('data-until')||'9999';if(today>=a&&today<=z)n[k].classList.add('on');}
 var e=document.querySelectorAll('.ny-year,.cur-year');for(var i=0;i<e.length;i++)e[i].textContent=y;
 })();
 </script>"""
