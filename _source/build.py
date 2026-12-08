@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Render the design-canvas pages (.dc.html) into a plain static website."""
+import hashlib
 import html, json, os, re, shutil, subprocess, sys
 
 SRC = sys.argv[1]   # folder with *.dc.html
@@ -144,6 +145,17 @@ def render(tpl, ctx):
     return ''.join(out)
 
 
+def asset_ver(path):
+    """Cache-busting suffix from the source file's content, so browsers fetch a changed image."""
+    rel = path[len('images/'):] if path.startswith('images/') else path
+    if rel == 'cskim.jpg':
+        rel = 'cskim2.jpg'
+    f = os.path.join(ASSETS, rel)
+    if not os.path.exists(f):
+        return ''
+    return '?v=' + hashlib.md5(open(f, 'rb').read()).hexdigest()[:8]
+
+
 def build_page(src_name, out_name, title):
     s = open(os.path.join(SRC, src_name), encoding='utf-8').read()
     helmet = re.search(r'<helmet>(.*?)</helmet>', s, re.S).group(1)
@@ -154,7 +166,7 @@ def build_page(src_name, out_name, title):
     body = re.sub(r'\s(hint-[\w-]+|onClick)="[^"]*"', '', body)
     body = render(body, [vals])
     for blob, path in BLOBS.items():
-        body = body.replace(blob, path)
+        body = body.replace(blob, path + asset_ver(path))
     for src, (dst, _) in PAGES.items():
         body = body.replace(f'href="{src}', f'href="{dst}')
     body = body.replace('href="#" style="color: #862633; border-bottom', f'href="{out_name}" style="color: #862633; border-bottom')
