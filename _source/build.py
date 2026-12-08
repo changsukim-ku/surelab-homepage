@@ -33,7 +33,7 @@ BLOBS = {
     '/_blob/5583ebb25b09567b8a8654c6176e422a': 'images/card_order.svg',
     '/_blob/e94a593d9b08112bc906aab7616e7bae': 'images/card_compress.svg',
     '/_blob/0687550905e7399cd1c8c2c51ee1ffcc': 'images/card_vision.svg',
-    '/_blob/db56b41b023cd010f91c2a727716c49d': 'images/hero.svg',
+    '/_blob/b1e2f391931276083dac1048d7d894e7': 'images/hero.svg',
     '/_blob/83b91072d1403df0a48cb584c65ba301': 'images/sel/bli.jpg',
     '/_blob/ccb93590fcaeae9dae3b5b572996fd34': 'images/sel/conord.jpg',
     '/_blob/e40b11f7ef250d51daa900c0d772d3e8': 'images/sel/gol.jpg',
