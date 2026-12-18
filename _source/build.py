@@ -27,7 +27,7 @@ BLOBS = {
     '/_blob/3104470b54c6270561a1d031b57ab750': 'images/people/hanbin_jeon.jpg',
     '/_blob/02c51b7c8286099bf0f76c6dc2251378': 'images/people/jintae_kim.jpg',
     '/_blob/96692bd09297d2354f27be5a82cf32e3': 'images/people/beomjun_shim.jpg',
-    '/_blob/1b3c5c29e43f478e4453e708e1f519ec': 'images/people/seunggyun_woo.jpg',
+    '/_blob/8249f3ddf6b9a3d8fda4bf3808255d10': 'images/people/seunggyun_woo.jpg',
     '/_blob/0a533688c2e34ef1652d2de64f81dcbc': 'images/people/chaewon_lee.jpg',
     '/_blob/d1353520c4fd854a6019c7cc62e7800b': 'images/people/saam.jpg',
     '/_blob/ec5ced9bdc459e3e62013aa2f28ddf38': 'images/people/thinh_nguyen.jpg',
