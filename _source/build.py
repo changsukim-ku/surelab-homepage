@@ -15,6 +15,7 @@ PAGES = {  # source -> (output file, page title)
     'Seminars.dc.html': ('seminars.html', 'Seminars · SuRe Lab'),
 }
 BLOBS = {
+    '/_blob/a3ee0678477709fd1e4950324c257fd4': 'images/lab/2026-12-19_wedding.jpg',
     '/_blob/eb78a1e16175a13c8873a8f7041376aa': 'images/cskim.jpg',
     '/_blob/783912d736126c95b5de85192345e40a': 'images/people/jiwon_kim.jpg',
     '/_blob/09bf4bf43c3dff5297d26a142de54c83': 'images/people/junhyeok_heo.jpg',
@@ -70,6 +71,22 @@ PUB_FILTER_JS = """<script>
 })();
 </script>"""
 
+
+PHOTO_JS = """<script>
+(function(){var W=document.querySelectorAll('.album-wrap');for(var w=0;w<W.length;w++)(function(wrap){
+var box=wrap.querySelector('.album'),tr=wrap.querySelector('.album-track'),nav=wrap.querySelector('.album-nav');if(!box||!tr)return;
+var it=tr.children,n=it.length,i=0,G=16,timer=null,hover=false;
+function vis(){var x=window.innerWidth;return Math.min(n,x<640?1:(x<960?2:3));}
+function lay(){var v=vis();for(var k=0;k<n;k++)it[k].style.flex='0 0 calc((100% - '+((v-1)*G)+'px) / '+v+')';
+box.style.maxWidth=(n==1?'820px':'');if(nav)nav.style.display=(n>v?'flex':'none');if(i>n-v)i=Math.max(0,n-v);go();}
+function go(){var w=it[0]?it[0].getBoundingClientRect().width:0;tr.style.transform='translateX('+(-i*(w+G))+'px)';}
+function step(d){var v=vis();if(n<=v)return;i=(i+d+(n-v+1))%(n-v+1);go();}
+function start(){if(timer)clearInterval(timer);if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;timer=setInterval(function(){if(!hover)step(1);},5000);}
+var p=wrap.querySelector('.album-prev'),q=wrap.querySelector('.album-next');
+if(p)p.addEventListener('click',function(){step(-1);start();});if(q)q.addEventListener('click',function(){step(1);start();});
+box.addEventListener('mouseenter',function(){hover=true;});box.addEventListener('mouseleave',function(){hover=false;});
+window.addEventListener('resize',lay);lay();start();})(W[w]);})();
+</script>"""
 
 SEASON_JS = """<script>
 (function(){
@@ -171,7 +188,7 @@ def build_page(src_name, out_name, title):
         body = body.replace(f'href="{src}', f'href="{dst}')
     body = body.replace('href="#" style="color: #862633; border-bottom', f'href="{out_name}" style="color: #862633; border-bottom')
     body = body.replace('<a href="#" style="display: flex; align-items: center; gap: 12px">', '<a href="index.html" style="display: flex; align-items: center; gap: 12px">')
-    body += SEASON_JS
+    body += SEASON_JS + PHOTO_JS
     if src_name == 'Publications.dc.html' and 'data-filter' in body:
         body += PUB_FILTER_JS
     page = f'''<!doctype html>
@@ -199,6 +216,7 @@ for src, (dst, title) in PAGES.items():
 shutil.copy(os.path.join(ASSETS, 'cskim2.jpg'), os.path.join(OUT, 'images', 'cskim.jpg'))
 shutil.copy(os.path.join(ASSETS, 'hero.svg'), os.path.join(OUT, 'images', 'hero.svg'))
 for _n in ('order','compress','vision'): shutil.copy(os.path.join(ASSETS, f'card_{_n}.svg'), os.path.join(OUT, 'images', f'card_{_n}.svg'))
+if os.path.isdir(os.path.join(ASSETS, 'lab')): shutil.copytree(os.path.join(ASSETS, 'lab'), os.path.join(OUT, 'images', 'lab'), dirs_exist_ok=True)
 shutil.copytree(os.path.join(ASSETS, 'people'), os.path.join(OUT, 'images', 'people'), dirs_exist_ok=True)
 shutil.copytree(os.path.join(ASSETS, 'sel'), os.path.join(OUT, 'images', 'sel'), dirs_exist_ok=True)
 open(os.path.join(OUT, 'favicon.svg'), 'w').write(FAVICON)

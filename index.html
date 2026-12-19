@@ -157,6 +157,23 @@ a{color:#17171B;text-decoration:none}a:hover{color:#862633}
 </div>
 </section>
 
+<section id="photos" class="album-wrap" style="border-top: 1px solid #E4E2DE">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px 8px; display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px">
+<h2 style="margin: 0; font-size: 36px; letter-spacing: -0.8px">Life at SuRe Lab</h2>
+<div class="album-nav" style="display: flex; gap: 8px"><button class="album-prev" aria-label="Previous photo" style="width: 40px; height: 40px; border: 1px solid #17171B; background: #FFFFFF; color: #17171B; font-size: 18px; cursor: pointer">←</button><button class="album-next" aria-label="Next photo" style="width: 40px; height: 40px; border: 1px solid #17171B; background: #FFFFFF; color: #17171B; font-size: 18px; cursor: pointer">→</button></div>
+</div>
+<div class="album" style="overflow: hidden">
+<div class="album-track" style="display: flex; gap: 16px; transition: transform 0.7s ease">
+<figure style="margin: 0; flex: 0 0 100%; display: flex; flex-direction: column; gap: 10px">
+<img src="images/lab/2026-12-19_wedding.jpg?v=47d83895" alt="SuRe Lab members and alumni at Wonhui Park's wedding, December 2026" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block">
+<figcaption style="font-size: 14px; color: #55555E">At Wonhui Park's wedding · Dec 19, 2026</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+
 <section id="join" style="border-top: 1px solid #E4E2DE">
 <div style="max-width: 1200px; margin: 0 auto; padding: 80px 32px; display: flex; flex-wrap: wrap; gap: 32px">
 <div style="flex: 1 1 480px; min-width: 0; background: #862633; color: #FFFFFF; padding: 40px; display: flex; flex-direction: column; gap: 16px">
@@ -204,6 +221,20 @@ if(s)document.body.setAttribute('data-season',s);
 var ts=now.toISOString().slice(0,16),n=document.querySelectorAll('.news,.dated');for(var k=0;k<n.length;k++){var a=n[k].getAttribute('data-from')||'0000',z=n[k].getAttribute('data-until')||'9999';if(ts.slice(0,a.length)>=a&&ts.slice(0,z.length)<=z)n[k].classList.add('on');}
 var e=document.querySelectorAll('.ny-year,.cur-year');for(var i=0;i<e.length;i++)e[i].textContent=y;
 })();
+</script><script>
+(function(){var W=document.querySelectorAll('.album-wrap');for(var w=0;w<W.length;w++)(function(wrap){
+var box=wrap.querySelector('.album'),tr=wrap.querySelector('.album-track'),nav=wrap.querySelector('.album-nav');if(!box||!tr)return;
+var it=tr.children,n=it.length,i=0,G=16,timer=null,hover=false;
+function vis(){var x=window.innerWidth;return Math.min(n,x<640?1:(x<960?2:3));}
+function lay(){var v=vis();for(var k=0;k<n;k++)it[k].style.flex='0 0 calc((100% - '+((v-1)*G)+'px) / '+v+')';
+box.style.maxWidth=(n==1?'820px':'');if(nav)nav.style.display=(n>v?'flex':'none');if(i>n-v)i=Math.max(0,n-v);go();}
+function go(){var w=it[0]?it[0].getBoundingClientRect().width:0;tr.style.transform='translateX('+(-i*(w+G))+'px)';}
+function step(d){var v=vis();if(n<=v)return;i=(i+d+(n-v+1))%(n-v+1);go();}
+function start(){if(timer)clearInterval(timer);if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;timer=setInterval(function(){if(!hover)step(1);},5000);}
+var p=wrap.querySelector('.album-prev'),q=wrap.querySelector('.album-next');
+if(p)p.addEventListener('click',function(){step(-1);start();});if(q)q.addEventListener('click',function(){step(1);start();});
+box.addEventListener('mouseenter',function(){hover=true;});box.addEventListener('mouseleave',function(){hover=false;});
+window.addEventListener('resize',lay);lay();start();})(W[w]);})();
 </script>
 </body>
 </html>
