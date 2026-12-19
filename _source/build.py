@@ -28,6 +28,7 @@ BLOBS = {
     '/_blob/56d84c8b0171137a81f72fe02728dfad': 'images/lab/2016-10-13_amsterdam.jpg',
     '/_blob/dfa2e72d32d3fa5b23dd352de80d92ec': 'images/lab/2013-06-01_homecoming_hike.jpg',
     '/_blob/0409f7454b4105734a2f3d1a7cf03a56': 'images/lab/2013-06-25_hallasan.jpg',
+    '/_blob/6825f9880ae7a9c04e173b8730de87ed': 'images/lab/2008-03_dinner.jpg',
     '/_blob/f4d481e338ed26509c5cd48874b27bda': 'images/lab/2008-02-25_marcelo.jpg',
     '/_blob/eb78a1e16175a13c8873a8f7041376aa': 'images/cskim.jpg',
     '/_blob/783912d736126c95b5de85192345e40a': 'images/people/jiwon_kim.jpg',
