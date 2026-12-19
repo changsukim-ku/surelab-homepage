@@ -28,6 +28,7 @@ BLOBS = {
     '/_blob/56d84c8b0171137a81f72fe02728dfad': 'images/lab/2016-10-13_amsterdam.jpg',
     '/_blob/dfa2e72d32d3fa5b23dd352de80d92ec': 'images/lab/2013-06-01_homecoming_hike.jpg',
     '/_blob/0409f7454b4105734a2f3d1a7cf03a56': 'images/lab/2013-06-25_hallasan.jpg',
+    '/_blob/4ce171f50d897eeaedf1c1d93d2dcc5b': 'images/lab/2014-04-26_homecoming.jpg',
     '/_blob/e4ad009a9491ef69b40d44442f11c0a7': 'images/lab/2011-09_icip_brussels.jpg',
     '/_blob/6825f9880ae7a9c04e173b8730de87ed': 'images/lab/2008-03_dinner.jpg',
     '/_blob/f4d481e338ed26509c5cd48874b27bda': 'images/lab/2008-02-25_marcelo.jpg',
