@@ -22,6 +22,7 @@ BLOBS = {
     '/_blob/87ac9b565410838cb99cd0275301c48f': 'images/lab/2022-10-18_icip.jpg',
     '/_blob/a3a9dab05a011792ca44a45615f3d8ea': 'images/lab/2018-09-10_eccv.jpg',
     '/_blob/2da6b6785d2e97f4f42738c10c52a89d': 'images/lab/2018-06-19_cvpr.jpg',
+    '/_blob/49b4cf2866d02bcdfdf41234ee9b3e35': 'images/lab/2018-03-24_campus.jpg',
     '/_blob/1b5f1688d60576a32b007d16ab2b6251': 'images/lab/2017-10-26_iccv.jpg',
     '/_blob/9aa9b8ea633389f40c2a54b30471653d': 'images/lab/2017-07-25_cvpr.jpg',
     '/_blob/56d84c8b0171137a81f72fe02728dfad': 'images/lab/2016-10-13_amsterdam.jpg',
