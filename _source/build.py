@@ -21,6 +21,7 @@ BLOBS = {
     '/_blob/2da6b6785d2e97f4f42738c10c52a89d': 'images/lab/2018-06-19_cvpr.jpg',
     '/_blob/1b5f1688d60576a32b007d16ab2b6251': 'images/lab/2017-10-26_iccv.jpg',
     '/_blob/9aa9b8ea633389f40c2a54b30471653d': 'images/lab/2017-07-25_cvpr.jpg',
+    '/_blob/70ed894716dc59e65519e9a1e8cb439d': 'images/lab/2016-10-14_eccv.jpg',
     '/_blob/dfa2e72d32d3fa5b23dd352de80d92ec': 'images/lab/2013-06-01_homecoming_hike.jpg',
     '/_blob/0409f7454b4105734a2f3d1a7cf03a56': 'images/lab/2013-06-25_hallasan.jpg',
     '/_blob/eb78a1e16175a13c8873a8f7041376aa': 'images/cskim.jpg',
