@@ -42,6 +42,7 @@ BLOBS = {
     '/_blob/6a35856ba09d17c2bef2fdf800c47315': 'images/lab/2022-10-18_icip_bordeaux.jpg',
     '/_blob/be267d10a5765ccf35892956972cbc6e': 'images/lab/2019-11-19_apsipa_lanzhou.jpg',
     '/_blob/e1420e6aa4118caba8aacb0b4c610595': 'images/lab/2018-02_ipiu_jeju.jpg',
+    '/_blob/56776ddf7da93b912db9d221f06e28ef': 'images/lab/2019-06_cvpr_longbeach.jpg',
     '/_blob/4ce171f50d897eeaedf1c1d93d2dcc5b': 'images/lab/2014-04-26_homecoming.jpg',
     '/_blob/e4ad009a9491ef69b40d44442f11c0a7': 'images/lab/2011-09_icip_brussels.jpg',
     '/_blob/6825f9880ae7a9c04e173b8730de87ed': 'images/lab/2008-03_dinner.jpg',
