@@ -28,8 +28,6 @@ BLOBS = {
     '/_blob/f417ea441167bda0bee81cc55ff58b73': 'images/lab/2015-09-19_tip_dinner.jpg',
     '/_blob/c41825ee574ddcd2305c3f9452f0d5a4': 'images/lab/2012-07-24_workshop.jpg',
     '/_blob/d14812de4321dea9eda3e8ced75774af': 'images/lab/2012-02-24_graduation.jpg',
-    '/_blob/4c202104ff1a77d2bb79bb78b918ea94': 'images/lab/2013-07-01_yeosu.jpg',
-    '/_blob/4f2b3684b4a2710b056f95db27f18cc0': 'images/lab/2012-10-02_orlando.jpg',
     '/_blob/08db0974bd99d612abec2b3cf2613a4f': 'images/lab/2012-09-30_keywest.jpg',
     '/_blob/c6912a5afdcebd7323c604867e150251': 'images/lab/2012-07-23_rafting.jpg',
     '/_blob/4ce171f50d897eeaedf1c1d93d2dcc5b': 'images/lab/2014-04-26_homecoming.jpg',
