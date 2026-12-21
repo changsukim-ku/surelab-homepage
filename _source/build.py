@@ -47,6 +47,7 @@ BLOBS = {
     '/_blob/1b38c806437e8ab963e5cf9a103d928d': 'images/lab/2007-07-12_haeundae.jpg',
     '/_blob/3b92622e41f97326d3d5142a58f3fbbc': 'images/lab/2025-06-13_homecoming.jpg',
     '/_blob/10f937de9d8bf345ce22b847e62fbe09': 'images/lab/2013-01-08_lab_panorama.jpg',
+    '/_blob/f702972512ab10b12e6d0a246e10f2a5': 'images/lab/2026-12-21_lab_today.jpg',
     '/_blob/4ce171f50d897eeaedf1c1d93d2dcc5b': 'images/lab/2014-04-26_homecoming.jpg',
     '/_blob/e4ad009a9491ef69b40d44442f11c0a7': 'images/lab/2011-09_icip_brussels.jpg',
     '/_blob/6825f9880ae7a9c04e173b8730de87ed': 'images/lab/2008-03_dinner.jpg',
