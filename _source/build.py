@@ -53,6 +53,8 @@ BLOBS = {
     '/_blob/c99dabbd8546cf387a71398e5e1269e7': 'images/lab/2022-06_cvpr_neworleans_hall.jpg',
     '/_blob/f22d9665f05cd984402a90fe529f9409': 'images/lab/2020-03-26_screen_baseball.jpg',
     '/_blob/0e54377821f3fd09ae4b941900830591': 'images/lab/2023-02-09_hallasan.jpg',
+    '/_blob/4b1018466f99ea89e275d6d272a0776a': 'images/lab/2021-10-07_lunch.jpg',
+    '/_blob/bb6ba7ec82b381ae4d695d4aea3a803a': 'images/lab/2020-04-15_han_river_ride.jpg',
     '/_blob/4ce171f50d897eeaedf1c1d93d2dcc5b': 'images/lab/2014-04-26_homecoming.jpg',
     '/_blob/e4ad009a9491ef69b40d44442f11c0a7': 'images/lab/2011-09_icip_brussels.jpg',
     '/_blob/6825f9880ae7a9c04e173b8730de87ed': 'images/lab/2008-03_dinner.jpg',
