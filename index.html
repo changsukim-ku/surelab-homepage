@@ -165,7 +165,7 @@ a{color:#17171B;text-decoration:none}a:hover{color:#862633}
 </div>
 <div class="album" style="overflow: hidden">
 <div class="album-track" style="display: flex; gap: 16px; transition: transform 0.7s ease">
-<figure style="margin: 0; flex: 0 0 100%; display: flex; flex-direction: column; gap: 10px">
+<figure data-pair="lab:2" style="margin: 0; flex: 0 0 100%; display: flex; flex-direction: column; gap: 10px">
 <img src="images/lab/2026-12-21_lab_today.jpg?v=29cabc6c" alt="The lab today, New Engineering Building, December 2026" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block">
 <figcaption style="font-size: 14px; color: #55555E">The lab today, New Engineering Building · Dec 21, 2026</figcaption>
 </figure>
@@ -241,7 +241,7 @@ a{color:#17171B;text-decoration:none}a:hover{color:#862633}
 <img src="images/lab/2013-06-01_homecoming_hike.jpg?v=788184a2" alt="MCL members hiking Cheonggyesan, June 1, 2013" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block">
 <figcaption style="font-size: 14px; color: #55555E">Hiking Cheonggyesan · Jun 1, 2013</figcaption>
 </figure>
-<figure style="margin: 0; flex: 0 0 100%; display: flex; flex-direction: column; gap: 10px">
+<figure data-pair="lab:1" style="margin: 0; flex: 0 0 100%; display: flex; flex-direction: column; gap: 10px">
 <img src="images/lab/2013-01-08_lab_panorama.jpg?v=eb1ebab1" alt="Won-Dong Jang at work in the old lab, Engineering Building II (now demolished), January 2013" loading="lazy" style="width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block">
 <figcaption style="font-size: 14px; color: #55555E">The old lab, Engineering Building II · Jan 8, 2013</figcaption>
 </figure>
@@ -368,7 +368,7 @@ var e=document.querySelectorAll('.ny-year,.cur-year');for(var i=0;i<e.length;i++
 </script><script>
 (function(){var W=document.querySelectorAll('.album-wrap');for(var w=0;w<W.length;w++)(function(wrap){
 var box=wrap.querySelector('.album'),tr=wrap.querySelector('.album-track'),nav=wrap.querySelector('.album-nav');if(!box||!tr)return;
-var a=Array.prototype.slice.call(tr.children);for(var c=a.length-1;c>0;c--){var r=Math.floor(Math.random()*(c+1)),x=a[c];a[c]=a[r];a[r]=x;}for(c=0;c<a.length;c++)tr.appendChild(a[c]);
+var a=Array.prototype.slice.call(tr.children);for(var c=a.length-1;c>0;c--){var r=Math.floor(Math.random()*(c+1)),x=a[c];a[c]=a[r];a[r]=x;}var U=[],K={};for(c=0;c<a.length;c++){var pr=(a[c].getAttribute('data-pair')||'').split(':');if(pr[0]){if(!K[pr[0]]){K[pr[0]]=[];U.push(K[pr[0]]);}K[pr[0]].push(a[c]);}else U.push([a[c]]);}for(c=0;c<U.length;c++){U[c].sort(function(x,y){return (+(x.getAttribute('data-pair')||'').split(':')[1]||0)-(+(y.getAttribute('data-pair')||'').split(':')[1]||0);});for(var e=0;e<U[c].length;e++)tr.appendChild(U[c][e]);}
 var it=tr.children,n=it.length,i=0,G=16,timer=null,hover=false;
 function vis(){var x=window.innerWidth;return Math.min(n,x<640?1:(x<960?2:3));}
 function lay(){var v=vis();for(var k=0;k<n;k++)it[k].style.flex='0 0 calc((100% - '+((v-1)*G)+'px) / '+v+')';
