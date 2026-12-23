@@ -16,6 +16,8 @@ PAGES = {  # source -> (output file, page title)
 }
 BLOBS = {
     '/_blob/a3ee0678477709fd1e4950324c257fd4': 'images/lab/2026-12-19_wedding.jpg',
+    '/_blob/54cf152f5532ebe26283adb9509a5b8d': 'images/lab/2026-04_jisoo_wedding.jpg',
+    '/_blob/20361d9ed9564fc8f826743ea95d2bdb': 'images/lab/2025-02_graduation.jpg',
     '/_blob/4ffade9ff98f067c8cc0806e17116472': 'images/lab/2024-06-18_seattle2.jpg',
     '/_blob/8cd1b60e931f8037b67fbad209610e26': 'images/lab/2024-05-07_iclr.jpg',
     '/_blob/a3a9dab05a011792ca44a45615f3d8ea': 'images/lab/2018-09-10_eccv.jpg',
@@ -65,7 +67,7 @@ BLOBS = {
     '/_blob/1b074af8ee16053049137c13335e7093': 'images/people/youngeon_kim.jpg',
     '/_blob/d7fdd4f5d7154b88cba05ed9cb625c17': 'images/people/minseo_cho.jpg',
     '/_blob/311cec25340ae8e15078fa79a2401e47': 'images/people/jinwon_ko.jpg',
-    '/_blob/38a38d37f12352a3567c465beaef63db': 'images/people/jaeseok_jang.jpg',
+    '/_blob/d61b903427a072803e5614a7b570b9a9': 'images/people/jaeseok_jang.jpg',
     '/_blob/5c749ba680f200760b3a82e4e8cbf377': 'images/people/seungmin_jeon.jpg',
     '/_blob/bb01036d2bcbcdc07958dbd3c2262285': 'images/people/donghyun_son.jpg',
     '/_blob/3104470b54c6270561a1d031b57ab750': 'images/people/hanbin_jeon.jpg',
