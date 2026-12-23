@@ -16,8 +16,6 @@ PAGES = {  # source -> (output file, page title)
 }
 BLOBS = {
     '/_blob/a3ee0678477709fd1e4950324c257fd4': 'images/lab/2026-12-19_wedding.jpg',
-    '/_blob/54cf152f5532ebe26283adb9509a5b8d': 'images/lab/2026-04_jisoo_wedding.jpg',
-    '/_blob/20361d9ed9564fc8f826743ea95d2bdb': 'images/lab/2025-02_graduation.jpg',
     '/_blob/4ffade9ff98f067c8cc0806e17116472': 'images/lab/2024-06-18_seattle2.jpg',
     '/_blob/8cd1b60e931f8037b67fbad209610e26': 'images/lab/2024-05-07_iclr.jpg',
     '/_blob/a3a9dab05a011792ca44a45615f3d8ea': 'images/lab/2018-09-10_eccv.jpg',
