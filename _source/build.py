@@ -142,11 +142,11 @@ var now=new Date(Date.now()+9*3600*1000),y=now.getUTCFullYear(),m=now.getUTCMont
 function near(md){if(!md)return false;var c=Date.UTC(y,+md.slice(0,2)-1,+md.slice(3));return Math.abs(t-c)<=3*86400000;}
 var h=L[y]||[];
 if(near(h[0]))s='seollal';else if(near(h[1]))s='chuseok';
-else if(m===11)s='xmas';else if(m===0&&d<=10)s='ny';
+else if(m===11&&d<=25)s='xmas';else if(m===11||(m===0&&d<=10))s='ny';
 else if(m===2&&d<=7)s='spring';else if(m===8&&d<=7)s='fall';
 if(s)document.body.setAttribute('data-season',s);
 var ts=now.toISOString().slice(0,16),n=document.querySelectorAll('.news,.dated');for(var k=0;k<n.length;k++){var a=n[k].getAttribute('data-from')||'0000',z=n[k].getAttribute('data-until')||'9999';if(ts.slice(0,a.length)>=a&&ts.slice(0,z.length)<=z)n[k].classList.add('on');}
-var e=document.querySelectorAll('.ny-year,.cur-year');for(var i=0;i<e.length;i++)e[i].textContent=y;
+var e=document.querySelectorAll('.cur-year');for(var i=0;i<e.length;i++)e[i].textContent=y;e=document.querySelectorAll('.ny-year');for(i=0;i<e.length;i++)e[i].textContent=m===11?y+1:y;
 })();
 </script>"""
 
